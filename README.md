@@ -1,7 +1,7 @@
  <h1 align="center">Umar Niazi</h1>
 
   <p align="center">
-    Cybersecurity student focused on security engineering, backend systems,
+    Cybersecurity graduate focused on security engineering, backend systems,
   and practical automation.
   </p>
 
@@ -15,7 +15,7 @@
 
   ### About
 
-  I am a final year Cybersecurity student at FAST NUCES.
+  I am a Cybersecurity graduate from FAST NUCES.
 
   I build software around security, networking, and backend-heavy systems. I
   am most interested in tools that turn messy technical inputs into clear,
